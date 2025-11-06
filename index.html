@@ -1,0 +1,269 @@
+<!DOCTYPE htmls
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suyog Talape - Portfolio</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #191919;
+        }
+        .container {
+            width: 90%;
+            max-width : 1100px;
+            margin : 0 auto;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+
+        }
+        header::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 20px;
+            background-color: #298069;
+            clip-path: polygon(00, 100% 100%, 0 100%);
+        }
+        header-content{
+            position: relative;
+            z-index: 1;
+        }
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+
+        }
+        header.contact-info {
+            list-style: none;
+            margin-top: 20px;
+
+        }
+        header.contact-info li {
+            margin-bottom: 10px;
+        }
+        header.contact-info a {
+            color: #ecf0f1;
+            text-decoration: none;
+        }
+        header.contact-info a:hover {
+            text-decoration: underline;
+
+        }
+
+        .navbar{
+            background-color: #34495e;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+        .navbar ul li {
+            margin: 0.20px;
+        }
+        .navbar ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            padding: 10px 20px;
+            transition: background 0.3s ease;
+        }
+        .navbar ul li a:hover {
+            background-color: #298069;
+            border-radius: 5px;
+        }
+        main {
+            padding: 40px 0;
+        }
+        section {
+            margin-bottom: 60px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        section:hover {
+            transform: translateY(-10px);
+        }
+        section h2 {
+            font-size: 2.2rem;
+            color: #2980b9;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #298069;
+            display: inline-block;
+            padding-bottom: 10p
+        }
+        .experience .job, .education .school {
+            margin-bottom: 20px
+        }
+        .experience .job h3, .education .school h3 {
+            font-size: 1.5rem;
+            color: #2c3e50;
+        }
+        .experience.job.company, .education .school .institution {
+            font-style: italic;
+            color: #7f8c8d;
+        }
+        .experience.job .dates, .education .school .dates {
+            font-size: 0.9rem;
+            color: #95a5a6;
+            margin-top: 5px;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+        }
+        .skills-grid .skill {
+            background-color: #298069;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            transition: background 0.3s ease;
+        }
+        .skills-grid .skill:hover {
+            background-color: #1abc9c;
+        }
+        .projects .project h3 {
+            font-size: 1 Srem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        .projects .project p {
+            font-size: 1.1rem;
+            color: #7f8c8d;
+        }
+        .footer{
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        footer p {
+            margin: 0;
+        }
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.5rem;
+            }
+            .header p {
+                font-size: 1rem;
+            }
+            section h2 {
+                font-size: 2rem;
+            }
+            .navbar ul li {
+            margin: 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+    <div class="container">
+        <div class="header-content">
+            <h1>Suyog Talape</h1>
+            <p>Python Developer | Web Enthusiast | Tech Innovator</p>
+            <ul class="contact-info">
+                <li>Email: <a href="mailto:aditij@example.com">suyog@example.com</a></li>
+                <li>Phone: +91-1234567890</li>
+                <li>Linkedin: <a href="https://www.lir.kedin.com/in/suyog-talape" target="_blank">linkedin.com/in/suyog talape</a></li>
+            </ul>
+        </div>
+    </div>
+    </header>
+    <nav class="navbar">
+        <ul>
+            <li><a href="#profile">Profile</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+    </nav>
+    <main class="container">
+        <section id="profile" class="profile">
+            <h2>Profile</h2>
+            <p>An innovative and results-driven Python Developer with a strong background in web development, machine learning, and data analysis. I am passionate about leveraging technology to solve real-world problems and continuously seek to expand my skill set in a dynamic environment.</p>
+        </section>
+        <section id="experience" class="experience">
+            <h2>Experience</h2>
+            <div class="job">
+                <h3>Python Developer Intern</h3>
+                <span class="company">Megaminds IT Services</span>
+                <span class="dates">June 2024-Present</span>
+                <p>Developed and optimized web applications using Python, Flask, and PostgreSQL Collaborated with cross functional teams to deliver scalable solutions for client projects.</p>
+            </div>
+            <div class="job">
+                <h3>Freelance Developer</h3>
+                <span class="company">Self-employed</span>
+                <span class="dates">January 2022- May 2024</span>
+                <p>Provided full-stack development services for various clients, focusing on creating responsive and user friendly websites. Utilized HTML, CSS, JavaScript, and Python for dynamic content delivery.</p>
+            </div>
+        </section>
+        <section id="education" class="education">
+            <h2>Education</h2>
+            <div class="school">
+                <h3>Bachelor of Technology in Computer Science</h3>
+                <span class="institution">ABC University</span>
+                <span class="dates">August 2018-May 2022</span>
+            </div>
+        </section>
+        <section id="skills" class="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">Python</div>
+                <div class="skill">C++</div>
+                <div class="skill">PHP</div>
+                <div class="skill">HTML & CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Flask</div>
+                <div class="skill">Machine Learning</div>
+                <div class="skill">Data Analysis</div>
+            </div>
+        </section>
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Freelance Platform</h3>
+                <p>Created a web platform connecting blue-collar workers with clients, featuring job postings, bidding, and user profiles. Developed using Flask, PostgreSQL, and Bootstrap.</p>
+            </div>
+            <div class="project">
+                <h3>Personal Portfolio Website</h3>
+                <p>Designed a responsive portfolio website to showcase my projects and skills, utilizing modern web  technologies including HTML5, CSS3, and JavaScript.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Aditi Janwade. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
